@@ -1,4 +1,4 @@
-FROM ghcr.io/naiba/bonds:0.32.0
+FROM ghcr.io/naiba/bonds:0.33.0
 
 ENV APP_ENV=production \
     BACKUP_DIR=/app/data/backups \
