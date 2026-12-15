@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       railway:
-        specifier: 3.22.0
-        version: 3.22.0
+        specifier: 3.22.1
+        version: 3.22.1
     devDependencies:
       '@tsconfig/node-ts':
         specifier: 23.6.5
@@ -964,8 +964,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  railway@3.22.0:
-    resolution: {integrity: sha512-mKZBhtvr68B7lAhuRyP/PSOc1WfYk+I5RPB+4TU0rKsMyRgaQrGcJ0uotycTfzc7UgQrLfpyCeWUGi460HdnQg==}
+  railway@3.22.1:
+    resolution: {integrity: sha512-C1bXzKZmIrBTVjj+hKlj7RUyZy4zG/6U81iWGLLwrGl9scqDITntem7sfUSZP6YZRQB+UgM1UHnkO8drkyeVqQ==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1525,7 +1525,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  railway@3.22.0:
+  railway@3.22.1:
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       graphql: 16.14.2
