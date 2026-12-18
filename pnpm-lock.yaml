@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       railway:
-        specifier: 3.24.0
-        version: 3.24.0
+        specifier: 3.25.0
+        version: 3.25.0
     devDependencies:
       '@tsconfig/node-ts':
         specifier: 23.6.5
@@ -964,10 +964,15 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  railway@3.24.0:
-    resolution: {integrity: sha512-EX94bmr2gmVCayW1CRxbPPvoqvkBb7h+KeUtICbzipOCssmlQSppUUPyS8ZYeS2Nf3Gq8vmuBV4T4vIgwin9Qg==}
+  railway@3.25.0:
+    resolution: {integrity: sha512-I6X+3Sev4UeSpx+pXd9k5U6uZPrmFW0o40CwNOOWq2ounN+SJ8JHPAGri0b6O1HSs6qX+mS0WRhTYHdzpDTkaQ==}
     engines: {node: '>=22'}
     hasBin: true
+    peerDependencies:
+      '@opentelemetry/api': ^1.9.0
+    peerDependenciesMeta:
+      '@opentelemetry/api':
+        optional: true
 
   resolve-pkg-maps@1.0.0:
     resolution: {integrity: sha512-seS2Tj26TBVOC2NIc2rOe2y2ZO7efxITtLZcGSOnHHNOQ7CkiUBfw0Iw2ck6xkIhPwLhKNLS8BO+hEpngQlqzw==}
@@ -1525,7 +1530,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  railway@3.24.0:
+  railway@3.25.0:
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.14.2)
       graphql: 16.14.2
